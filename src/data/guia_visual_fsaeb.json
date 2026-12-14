@@ -1,0 +1,296 @@
+{
+    "IN-01": {
+        "termino": "Casco reglamentario (Helmet)",
+        "que_es": "Casco integral cerrado con visor homologado para automovilismo (Snell, SFI o FIA). Los cascos de moto comunes con sello INMETRO NO sirven para FSAE Brasil.",
+        "como_verificar": "Buscá la etiqueta interna cosida o pegada bajo el acolchado (Snell SA/M/K, FIA 8859/8860 o SFI). Revisá que no tenga golpes, rajaduras ni perforaciones para cámaras.",
+        "busqueda_imagenes": "Formula SAE Snell FIA helmet sticker label inside",
+        "imagen_local": null
+    },
+    "IN-02": {
+        "termino": "Indumentaria ignífuga (Driver Suit & Gear)",
+        "que_es": "Equipo completo antiflama de piloto: buzo de 1 pieza (mín. 2 capas), balaclava (pasamontañas), guantes, medias y botas homologadas. Protege contra fuego en caso de fuga de combustible.",
+        "como_verificar": "Chequeá las etiquetas SFI 3.2A/5 o FIA 8856 en buzo, guantes y botas. Verificá que no haya agujeros en la suela ni telas sintéticas (poliéster/nylon) debajo.",
+        "busqueda_imagenes": "FIA 8856 SFI 3.2A/5 racing suit gloves boots label",
+        "imagen_local": null
+    },
+    "IN-03": {
+        "termino": "Sujetadores de brazos (Arm Restraints)",
+        "que_es": "Correas que van en las muñecas del piloto y se enganchan al arnés para evitar que los brazos salgan fuera del habitáculo si el auto vuelca.",
+        "como_verificar": "Comprobá que sean comerciales con etiqueta (ej. SFI 3.3) y que el piloto atado pueda soltarse solo con un movimiento rápido.",
+        "busqueda_imagenes": "SFI 3.3 arm restraints formula sae racing",
+        "imagen_local": null
+    },
+    "IN-04": {
+        "termino": "Matafuegos de seguridad (Fire Extinguishers)",
+        "que_es": "Dos extintores de polvo químico seco para actuar ante incendios en boxes o en pista. Nunca van montados en el auto: uno queda en el box y el otro acompaña siempre en el Push Bar.",
+        "como_verificar": "Verificá etiqueta 10BC / 1A 10BC, peso mínimo 0.9 kg, aguja del manómetro en zona verde y fecha de vencimiento vigente.",
+        "busqueda_imagenes": "Formula SAE push bar fire extinguisher mount",
+        "imagen_local": null
+    },
+    "IN-05": {
+        "termino": "Neumáticos de lluvia (Wet Tires)",
+        "que_es": "Cubiertas con dibujo de fábrica para drenar agua si llueve en competencia. No se permite tallar slicks a mano.",
+        "como_verificar": "Medí la profundidad del dibujo con calibre o profundímetro: debe ser de al menos 2.4 mm en toda la banda de rodamiento.",
+        "busqueda_imagenes": "Formula SAE wet tires Hoosier rain tread",
+        "imagen_local": null
+    },
+    "IN-06": {
+        "termino": "Números y stickers oficiales (Vehicle Identification)",
+        "que_es": "Numeración del auto (frente y laterales), nombre de la universidad y espacio reservado en la trompa para las calcomanías oficiales de SAE Brasil y sponsors.",
+        "como_verificar": "Medí con regla: altura de número >= 150 mm, grosor de trazo >= 18 mm, borde libre de 25 mm y contraste alto. Dejá libre 25 x 20 cm en la trompa.",
+        "busqueda_imagenes": "Formula SAE Brasil car numbers nose stickers",
+        "imagen_local": null
+    },
+    "CH-01": {
+        "termino": "Agujeros de inspección y soldaduras (Inspection Holes)",
+        "que_es": "Perforaciones de 4.5 mm en los arcos de seguridad para que los jueces midan el espesor real de la pared del caño con un calibre especial.",
+        "como_verificar": "Perforá Ø 4.5 mm en tramo recto (nunca en una curva) del Main Hoop y Front Hoop. Revisá que ninguna soldadura del chasis haya sido amolada.",
+        "busqueda_imagenes": "Formula SAE main hoop inspection hole 4.5mm weld",
+        "imagen_local": null
+    },
+    "CH-02": {
+        "termino": "Arco Principal (Main Hoop)",
+        "que_es": "Es el arco tubular principal detrás de la cabeza del piloto que lo protege en caso de vuelco. Debe hacerse con un solo tubo continuo doblado, sin empalmes.",
+        "como_verificar": "Confirmá tubo de acero Size A (mín. Ø 25.0 x 2.0 mm), inclinación < 10° respecto a la vertical y ancho interno inferior >= 380 mm.",
+        "busqueda_imagenes": "Formula SAE chassis Main Hoop steel tube frame diagram",
+        "imagen_local": null
+    },
+    "CH-03": {
+        "termino": "Tirantes del Arco Principal (Main Hoop Braces)",
+        "que_es": "Dos tubos rectos que sostienen el Main Hoop hacia atrás (o adelante) para evitar que se doble en un vuelco, más los tubos triangulados de soporte en sus extremos.",
+        "como_verificar": "Medí que salgan a <= 160 mm desde el tope del Main Hoop, formen un ángulo >= 30° con él y descarguen en nodos triangulados del chasis.",
+        "busqueda_imagenes": "Formula SAE Main Hoop Bracing diagram chassis",
+        "imagen_local": null
+    },
+    "CH-04": {
+        "termino": "Arco Delantero y Tirantes (Front Hoop & Bracing)",
+        "que_es": "Arco tubular ubicado delante de las piernas/volante del piloto. Junto con el Main Hoop forma la 'jaula' que protege la cabeza en un vuelco.",
+        "como_verificar": "Verificá que su parte más alta quede arriba del volante, a <= 250 mm delante del mismo, inclinación < 20° y tirantes delanteros a <= 50 mm del tope.",
+        "busqueda_imagenes": "Formula SAE Front Hoop and Front Hoop Bracing diagram",
+        "imagen_local": null
+    },
+    "CH-05": {
+        "termino": "Estructura de Impacto Lateral (Side Impact Structure - SIS)",
+        "que_es": "Los tubos laterales que protegen el torso y piernas del piloto ante un choque de costado (mínimo 3 tubos por lado: superior, inferior y diagonal).",
+        "como_verificar": "Medí la altura desde la base del tubo inferior hasta el borde superior del tubo superior: debe quedar entre 290 mm y 345 mm.",
+        "busqueda_imagenes": "Formula SAE Side Impact Structure tube frame diagram",
+        "imagen_local": null
+    },
+    "CH-06": {
+        "termino": "Placa Anti-Intrusión (Anti Intrusion Plate - AIP)",
+        "que_es": "Chapa metálica sólida montada en el frente del chasis (entre el Front Bulkhead y el Atenuador) para impedir que objetos entren a los pies del piloto en un choque frontal.",
+        "como_verificar": "Medí espesor con calibre: acero >= 1.5 mm o aluminio >= 4.0 mm. Revisá cordones de soldadura (>= 25 mm) o los 8 bulones críticos M8 espaciados >= 50 mm.",
+        "busqueda_imagenes": "Formula SAE Anti Intrusion Plate front bulkhead",
+        "imagen_local": null
+    },
+    "CH-07": {
+        "termino": "Atenuador de Impacto y X-Brace (Impact Attenuator & Front Bulkhead)",
+        "que_es": "Bloque deformable (tipo panal de abeja o espuma homologada por SAE) montado en la punta del chasis para absorber la energía de un choque frontal. El X-brace es un tubo en diagonal/cruz en el marco frontal.",
+        "como_verificar": "Verificá centrado lateral, altura del borde inferior <= 175 mm sobre la base del Lower SIS y que el Front Bulkhead tenga diagonal o X-brace Size C (mín. 25 x 1.2 mm) si usan Honeycomb estándar.",
+        "busqueda_imagenes": "Formula SAE standard honeycomb impact attenuator front bulkhead diagonal",
+        "imagen_local": null
+    },
+    "CH-08": {
+        "termino": "Despeje de pedalera (Pedal Box Clearance)",
+        "que_es": "Espacio libre de seguridad entre los pedales (en su posición más adelantada y pisados a fondo) y la placa frontal AIP para que los pies no queden atrapados.",
+        "como_verificar": "Llevá la pedalera al ajuste más adelantado, pisá a fondo y medí >= 25 mm libres hasta la cara trasera de la AIP y el Front Bulkhead.",
+        "busqueda_imagenes": "Formula SAE pedal box clearance front bulkhead",
+        "imagen_local": null
+    },
+    "CK-01": {
+        "termino": "Plantillas de Cockpit (Cockpit Opening & Internal Cross Section Templates)",
+        "que_es": "Dos moldes rígidos con medidas oficiales que los jueces pasan por el habitáculo para asegurar que cualquier piloto pueda entrar y salir rápido sin trabarse.",
+        "como_verificar": "Fabricá ambas plantillas en cartón rígido o madera con las cotas de T.1.1 y T.1.2 y probá que pasen sin tocar tubos, cables ni columna de dirección.",
+        "busqueda_imagenes": "Formula SAE cockpit opening template internal cross section",
+        "imagen_local": null
+    },
+    "CK-02": {
+        "termino": "Plantilla Percentil 95 (Percy / Helmet Clearance)",
+        "que_es": "Es una silueta que representa a un piloto alto ('Percy'). Garantiza que si el auto vuelca, la cabeza del piloto nunca toque el asfalto.",
+        "como_verificar": "Tirá un hilo tenso del tope del Main Hoop al Front Hoop (y a la base de los braces traseros): el casco debe quedar al menos 50 mm por debajo.",
+        "busqueda_imagenes": "Formula SAE 95th percentile male template Percy helmet clearance",
+        "imagen_local": null
+    },
+    "CK-03": {
+        "termino": "Apoyacabeza y Padding (Head Restraint & Roll Bar Padding)",
+        "que_es": "Almohadilla rígida absorbente detrás del casco (espuma especial SFI 45.2 / CONFOR, no gomaespuma común) y protector en los tubos cercanos a la cabeza.",
+        "como_verificar": "Medí espesor >= 38 mm, ancho >= 15 cm y distancia al casco <= 25 mm. Dejá un agujero de ~20 mm en el tapizado trasero para que el juez vea la espuma.",
+        "busqueda_imagenes": "Formula SAE head restraint SFI 45.2 roll bar padding",
+        "imagen_local": null
+    },
+    "CK-04": {
+        "termino": "Arnés de competición (Driver Harness)",
+        "que_es": "Cinturón de seguridad de 5, 6 o 7 puntos que sujeta al piloto al chasis. Sus anclajes tienen ángulos estrictos para no lesionar hombros o columna en un choque.",
+        "como_verificar": "Chequeá etiqueta vigente 2026 (SFI 16.1/16.5 o FIA 8853), barra de hombros Size A, separación 175–235 mm y ángulo +10°/-20°. Sobrantes > 100 mm bien enrollados.",
+        "busqueda_imagenes": "Formula SAE harness mounting angles shoulder bar diagram",
+        "imagen_local": null
+    },
+    "CK-05": {
+        "termino": "Pared Cortafuegos (Firewall)",
+        "que_es": "Panel rígido e incombustible entre la espalda del piloto y el motor/tanque/batería para bloquear fuego o salpicaduras de fluidos calientes.",
+        "como_verificar": "Mirando desde el cockpit con linterna no debe verse luz hacia el compartimiento motor ni aberturas sin sellar. Sellá pasacables con grommets y cinta de aluminio (no Silver Tape).",
+        "busqueda_imagenes": "Formula SAE firewall cockpit aluminum seal",
+        "imagen_local": null
+    },
+    "CK-06": {
+        "termino": "Cierre de piso y protección térmica (Floor Closeout)",
+        "que_es": "Piso cerrado del habitáculo (de pedales a firewall) para evitar que el piloto toque el asfalto o entren piedras, más aislación contra el calor del escape/agua.",
+        "como_verificar": "Verificá que no haya rendijas > 3 mm entre paneles del piso y que ningún tubo caliente (> 60°C) quede accesible a las piernas o brazos del piloto.",
+        "busqueda_imagenes": "Formula SAE floor closeout cockpit chassis",
+        "imagen_local": null
+    },
+    "DN-01": {
+        "termino": "Distancia entre ejes, trocha y despeje (Wheelbase, Track & Ground Clearance)",
+        "que_es": "Dimensiones externas básicas del auto: largo entre ejes delantero/trasero (wheelbase), ancho entre ruedas izquierda/derecha (track) y altura al piso.",
+        "como_verificar": "Medí con cinta métrica con piloto sentado: entre ejes >= 1525 mm, trocha menor >= 75% de la mayor y altura bajo Lower SIS <= 90 mm (ideal <= 75 mm).",
+        "busqueda_imagenes": "Formula SAE wheelbase track width ground clearance diagram",
+        "imagen_local": null
+    },
+    "DN-02": {
+        "termino": "Suspensión y rótulas en doble cizalladura (Suspension & Captured Rod Ends)",
+        "que_es": "Sistema de parrillas y amortiguadores. 'Doble cizalladura' significa que el bulón de la rótula está agarrado por dos orejas (una de cada lado) o tiene una arandela de captura por si la rótula se sale.",
+        "como_verificar": "Con el piloto sentado, verificá >= 50 mm de recorrido útil (compresión + extensión) y que ninguna rótula en voladizo pueda salirse si falla la bola.",
+        "busqueda_imagenes": "Formula SAE rod end double shear safety washer suspension",
+        "imagen_local": null
+    },
+    "DN-03": {
+        "termino": "Dirección y volante extraíble (Steering & Quick Disconnect)",
+        "que_es": "Sistema mecánico de dirección sin juego excesivo y volante con acople rápido para que el piloto pueda salir en menos de 5 segundos.",
+        "como_verificar": "Mové el volante suavemente: juego muerto < 7°. Probá sacar y poner el volante usando guantes antiflama puestos. Sin bordes filosos ni forma abierta en H/8.",
+        "busqueda_imagenes": "Formula SAE steering wheel quick release disconnect",
+        "imagen_local": null
+    },
+    "DN-04": {
+        "termino": "Frenos de doble circuito (Dual Hydraulic Brake System)",
+        "que_es": "Dos circuitos independientes (típicamente delantero y trasero con dos bombas y balance bar) para que si se rompe una manguera el auto siga frenando con el otro eje.",
+        "como_verificar": "Revisá que haya 2 bombas/reservorios independientes, líneas malladas o rígidas (nunca plástico pelado) y pedal robusto que resista 2000 N (~200 kg).",
+        "busqueda_imagenes": "Formula SAE dual master cylinder balance bar brake pedal",
+        "imagen_local": null
+    },
+    "DN-05": {
+        "termino": "Luz de freno trasera (Brake Light)",
+        "que_es": "Luz roja trasera obligatoria que se enciende apenas se pisa el pedal de freno para avisar a los oficiales y autos en pista.",
+        "como_verificar": "Medí el área iluminada (>= 15 cm²), confirmá fondo negro, ubicación centrada entre eje trasero y hombros, y probala a plena luz del sol.",
+        "busqueda_imagenes": "Formula SAE rear brake light LED black background",
+        "imagen_local": null
+    },
+    "DN-06": {
+        "termino": "Cubre cadena y protecciones (Chain Scatter Shield & Finger Guards)",
+        "que_es": "Chapa de acero gruesa que envuelve el recorrido de la cadena para contenerla si se corta a altas RPM, más tapas sobre piezas giratorias.",
+        "como_verificar": "Medí con calibre: acero sólido (sin perforar) >= 2.66 mm de espesor, ancho >= 3 veces la cadena, fijado con bulones críticos >= M6.",
+        "busqueda_imagenes": "Formula SAE chain scatter shield steel guard",
+        "imagen_local": null
+    },
+    "DN-07": {
+        "termino": "Punto de crique y barra de empuje (Jacking Point & Push Bar)",
+        "que_es": "Un tubo trasero pintado de naranja para levantar el auto rápido con el crique rápido (quick jack) y una barra desmontable para mover el auto empujando en boxes.",
+        "como_verificar": "Verificá tubo trasero naranja Ø 25–30 mm, largo libre >= 280 mm y altura >= 75 mm. Probá que 2 personas de pie puedan empujar, frenar y tirar hacia atrás con el Push Bar.",
+        "busqueda_imagenes": "Formula SAE orange jacking point push bar",
+        "imagen_local": null
+    },
+    "MC-01": {
+        "termino": "Brida restrictora de admisión (20 mm Intake Restrictor)",
+        "que_es": "Un estrechamiento circular rígido de máximo 20.0 mm por donde debe pasar TODO el aire que entra al motor Kawasaki Z400 (limita la potencia de forma pareja entre equipos).",
+        "como_verificar": "Orden obligatorio: Mariposa -> Restrictor (Ø <= 20.0 mm) -> Motor. Dejá acceso fácil para que el juez pase su calibre 'go/no-go' de 20 mm.",
+        "busqueda_imagenes": "Formula SAE 20mm intake restrictor venturi plenum",
+        "imagen_local": null
+    },
+    "MC-02": {
+        "termino": "Acelerador mecánico y doble resorte (Throttle Cable & Return Springs)",
+        "que_es": "Cable físico que une el pedal con el cuerpo de mariposa del Z400, con al menos 2 resortes independientes que cierren la mariposa si uno se rompe.",
+        "como_verificar": "Desconectá un resorte a la vez: el otro solo debe cerrar completamente la mariposa sin trabarse. Verificá >= 50 mm de distancia al escape y tope físico en el pedal.",
+        "busqueda_imagenes": "Formula SAE throttle body dual return springs mechanical cable",
+        "imagen_local": null
+    },
+    "MC-03": {
+        "termino": "Drenaje manual de combustible (Manual Fuel Drain)",
+        "que_es": "Válvula o tapón accesible para vaciar el tanque por gravedad sin usar bombas eléctricas. En FSAE Brasil el auto debe llegar completamente seco a Inspección Técnica.",
+        "como_verificar": "Probá vaciar el tanque manualmente con un bidón debajo y verificá que el tanque quede protegido dentro de la estructura primaria del chasis.",
+        "busqueda_imagenes": "Formula SAE fuel tank aluminum drain valve",
+        "imagen_local": null
+    },
+    "MC-04": {
+        "termino": "Cuello de carga y tubo visor (Fuel Filler Neck & Sight Tube)",
+        "que_es": "Boca de llenado del tanque más un tubito transparente vertical donde los jueces ven exactamente el nivel de nafta antes y después del Tilt Test y Endurance.",
+        "como_verificar": "Medí cuello >= 35 mm diámetro interno y >= 125 mm alto. Tubo visor >= 125 mm alto, >= 6 mm DI, con línea permanente a 12–25 mm del tope visible por 2 personas. Chequeá válvula antivuelco en venteo.",
+        "busqueda_imagenes": "Formula SAE fuel filler neck sight tube level line",
+        "imagen_local": null
+    },
+    "MC-05": {
+        "termino": "Líneas de combustible y riel (Fuel Lines & Fuel Rail)",
+        "que_es": "Mangueras de alta presión que llevan la gasolina E25 desde el tanque hasta los inyectores del Z400.",
+        "como_verificar": "Asegurá el riel de inyectores con bulones críticos. Usá terminales AN roscados/prensados: en Brasil las mangueras metálicas malladas NO pueden llevar abrazaderas de ningún tipo.",
+        "busqueda_imagenes": "Formula SAE braided AN fuel lines fittings fuel rail",
+        "imagen_local": null
+    },
+    "MC-06": {
+        "termino": "Recipientes de derrame (Catch Cans) y agua pura",
+        "que_es": "Botellas rígidas (mín. 0.9 L) conectadas a los venteos de refrigerante y aceite para juntar fluidos si el motor recalienta y evitar que caigan a la pista. El radiador solo puede llevar agua pura.",
+        "como_verificar": "Confirmá agua pura (sin aditivo refrigerante), botellas resistentes a agua hirviendo (>= 0.9 L) fijadas sólidamente detrás del firewall (sin precintos) y 2 agujeros de drenaje Ø 25 mm en el piso.",
+        "busqueda_imagenes": "Formula SAE coolant oil catch can mount",
+        "imagen_local": null
+    },
+    "MC-07": {
+        "termino": "Escape y prohibición de cinta térmica (Exhaust & No Header Wrap)",
+        "que_es": "Tubo de escape y silenciador del Z400. No se permite envolverlo con cinta fibrosa porque si cae aceite o nafta encima la cinta la absorbe y se prende fuego.",
+        "como_verificar": "Medí salida <= 45 cm detrás del eje trasero y <= 60 cm del suelo. Si necesitás aislar calor, usá chapas metálicas reflectivas con separación de aire, nunca cinta wrap.",
+        "busqueda_imagenes": "Formula SAE exhaust exit heat shield",
+        "imagen_local": null
+    },
+    "EL-01": {
+        "termino": "Batería LV y fusible principal (Low Voltage Battery)",
+        "que_es": "Batería de 12V que alimenta la FT450, bomba, encendido y arranque eléctrico a bordo (el auto debe arrancar solo, sin batería externa).",
+        "como_verificar": "Confirmá soporte rígido debajo de la barra de hombros, capuchón aislante en el borne positivo (+) y fusible principal lo más cerca posible del borne.",
+        "busqueda_imagenes": "Formula SAE 12v battery mount fuse positive terminal cover",
+        "imagen_local": null
+    },
+    "EL-02": {
+        "termino": "Corte general exterior (Primary Master Switch FIA 6 polos)",
+        "que_es": "Llave rotativa roja en el costado derecho del Main Hoop para que un rescatista corte TODA la electricidad y apague el motor desde afuera. La versión FIA 6 polos incluye resistencia de descarga para no quemar el alternador.",
+        "como_verificar": "Ubicación a la derecha del piloto junto al Main Hoop. Posición ON horizontal y marcada; OFF marcada. Al girarla con el motor en marcha debe apagarse al instante.",
+        "busqueda_imagenes": "FIA 6 pole master kill switch wiring diagram resistor Formula SAE",
+        "imagen_local": null
+    },
+    "EL-03": {
+        "termino": "Botón de emergencia en cabina (Cockpit Main Switch)",
+        "que_es": "Botón rojo tipo hongo ('golpe de puño') junto al volante para que el piloto atado pueda apagar el motor y bomba de nafta de un golpe ante una emergencia.",
+        "como_verificar": "Diámetro >= 24 mm, acción push-pull o push-rotate (apretar = apagar), alcanzable con arnés puesto y con sticker internacional de rayo rojo en triángulo azul/blanco.",
+        "busqueda_imagenes": "Formula SAE cockpit kill switch emergency stop button triangle sticker",
+        "imagen_local": null
+    },
+    "EL-04": {
+        "termino": "Switch de sobre-recorrido de freno (BOTS - Brake Over Travel Switch)",
+        "que_es": "Interruptor mecánico detrás del pedal de freno que se activa si el pedal se va al fondo por una falla hidráulica. Corta el encendido/bomba de forma puramente eléctrica (sin pasar por la ECU FT450).",
+        "como_verificar": "Simulá un recorrido excesivo del pedal: el BOTS debe quedar trabado en OFF, apagar el motor y NO permitir que el piloto lo vuelva a activar desde sentado.",
+        "busqueda_imagenes": "Formula SAE Brake Over Travel Switch BOTS pedal box mount",
+        "imagen_local": null
+    },
+    "PP-01": {
+        "termino": "Prueba de salida de emergencia (Egress Test)",
+        "que_es": "Simulacro cronometrado donde cada piloto completamente equipado y atado debe soltarse, sacar el volante y salir del auto con ambos pies en el piso en 5 segundos o menos.",
+        "como_verificar": "Cronometrá a todos los pilotos con casco, guantes y buzo puestos, saliendo tanto por la izquierda como por la derecha (el juez elige el lado en Brasil).",
+        "busqueda_imagenes": "Formula SAE egress test 5 seconds driver exit",
+        "imagen_local": null
+    },
+    "PP-02": {
+        "termino": "Mesa de inclinación (Tilt Test 45° / 60°)",
+        "que_es": "Plataforma hidráulica que inclina el auto lateralmente con el piloto adentro y el tanque lleno: a 45° verifica que no pierda líquidos; a 60° simula 1.7 G de curva para verificar que no vuelque.",
+        "como_verificar": "Llená todos los fluidos al nivel máximo (visor en la marca), chequeá tapas, venteos y catch cans, y asegurate de que las 4 ruedas apoyen sin derrames inflamables.",
+        "busqueda_imagenes": "Formula SAE tilt table test 60 degrees",
+        "imagen_local": null
+    },
+    "PP-03": {
+        "termino": "Prueba de ruido y cortes (Noise & Switch Test)",
+        "que_es": "Medición con decibelímetro del escape del Z400 en ralentí y acelerado en neutro, más prueba en vivo de los 3 cortes de emergencia (Master Switch, Cockpit Switch y BOTS).",
+        "como_verificar": "Medí a 0.5 m y 45° del escape (<= 103 dBC ralentí / <= 110 dBC en régimen). Llevá gafas de seguridad y protectores auditivos para los integrantes que acompañan el auto.",
+        "busqueda_imagenes": "Formula SAE noise test sound level meter exhaust 45 degrees",
+        "imagen_local": null
+    },
+    "PP-04": {
+        "termino": "Prueba dinámica de frenos (Brake Test)",
+        "que_es": "Prueba en recta donde el piloto acelera y clava los frenos para demostrar que el auto puede bloquear las 4 ruedas a la vez sin apagarse y en línea recta.",
+        "como_verificar": "Practicá en pista segura: acelerar en 2da, frenar fuerte bloqueando las 4 ruedas al unísono (un observador mira las 4 gomas) y mantener el motor encendido (embrague apretado).",
+        "busqueda_imagenes": "Formula SAE brake test lock all four wheels",
+        "imagen_local": null
+    }
+}

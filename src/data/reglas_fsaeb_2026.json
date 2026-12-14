@@ -1,0 +1,788 @@
+{
+    "metadata": {
+        "competencia": "Formula SAE Brasil 2026",
+        "reglas_base": "Formula SAE Rules 2026 V1.0 + Addendum FSAEB 2026 V1.0 (prevalece Addendum por BR.1.3)",
+        "idioma_oficial": "Inglés exclusivo para entregas y comunicación online (BR.2.1.1)",
+        "vehiculo": {
+            "equipo": "UNNOBA ET Motorsport",
+            "categoria": "IC (Combustión Interna)",
+            "motor": "Kawasaki Z400",
+            "ecu": "FuelTech FT450 (Acelerador mecánico por cable)",
+            "combustible": "Gasolina E25 (Brida 20.0 mm | Factor CO2: 2.178 kg/L)",
+            "chasis": "Tubular de acero (F.6)",
+            "atenuador": "Estándar habilitado por SAE (modelo a definir)"
+        },
+        "alerta_atenuador": "Si se elige Standard Honeycomb IA (o Front Bulkhead > 400x350 mm), F.8.4.3.a exige soldar diagonal o X-brace Size C (mín. 25.0 x 1.2 mm acero) en el Front Bulkhead para evitar ensayos físicos.",
+        "puntajes": {
+            "total": 1000,
+            "estaticos_total": 385,
+            "dinamicos_total": 615,
+            "estaticos": [
+                {
+                    "evento": "Presentation",
+                    "puntos": 85,
+                    "nota": "BR.2.3"
+                },
+                {
+                    "evento": "Cost",
+                    "puntos": 120,
+                    "nota": "Cost 40, BOM 25, Manuf. Feasibility 25, Real Case 30 (BR.6.3.1)"
+                },
+                {
+                    "evento": "Design",
+                    "puntos": 180,
+                    "nota": "Incluye 20 pts de Low Voltage & Data Acquisition (BR.6.2.1)"
+                }
+            ],
+            "dinamicos": [
+                {
+                    "evento": "Acceleration",
+                    "puntos": 90,
+                    "nota": "75 m rectos (BR.2.3)"
+                },
+                {
+                    "evento": "Skid Pad",
+                    "puntos": 75,
+                    "nota": "Figura en 8 (BR.2.3)"
+                },
+                {
+                    "evento": "Autocross",
+                    "puntos": 120,
+                    "nota": "Ordena salida de Endurance (BR.2.3)"
+                },
+                {
+                    "evento": "Efficiency",
+                    "puntos": 100,
+                    "nota": "E25 = 2.178 kg CO2/L (BR.7.9)"
+                },
+                {
+                    "evento": "Endurance",
+                    "puntos": 230,
+                    "nota": "22 km con cambio de piloto (BR.2.3)"
+                }
+            ]
+        }
+    },
+    "nomenclatura": {
+        "patron": "[TeamNumber]_FSAEB2026_[Acronym]_[Institution]_[TeamName]",
+        "ejemplo": "01_FSAEB2026_SES_UNNOBA_ETMotorsport",
+        "reglas": [
+            "Número de equipo con 2 dígitos (ej: 01, 09, 41) sin letra E.",
+            "Sin espacios ni caracteres especiales (usar guion bajo _).",
+            "Si es una corrección, agregar índice numérico a la sigla (ej: SES2).",
+            "Todo documento oficial debe entregarse exclusivamente en inglés (BR.2.1.1)."
+        ],
+        "penalidades": {
+            "nombre_incorrecto": -5,
+            "demora_24h": -20,
+            "exceso_peso_cada_10mb": -5,
+            "formato_plantilla": "-2 a -10"
+        },
+        "alerta_google_sheets": "NO editar planillas .XLSX en Google Sheets: corrompe celdas bloqueadas y el archivo se marca como Not Submitted (BR.3.7.5.1)."
+    },
+    "entregables": [
+        {
+            "id": "ENT-SES",
+            "sigla": "SES",
+            "nombre": "Structural Equivalency Spreadsheet",
+            "regla": "F.2.1 / PS.2 / BR.3.7",
+            "formato": ".XLSX",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Tech",
+            "obligatorio": true,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Usar plantilla oficial sin alterar formato ni desbloquear celdas. Menos rechazos de SES mejoran el orden de fila en Inspección Técnica (BR.5.2.2.1)."
+        },
+        {
+            "id": "ENT-IAD",
+            "sigla": "IAD",
+            "nombre": "Impact Attenuator Data (Atenuador Estándar)",
+            "regla": "F.8.8.1 / F.8.8.3",
+            "formato": ".PDF / En SES",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Tech",
+            "obligatorio": true,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Con Atenuador Estándar habilitado por SAE se eximen ensayos físicos, pero es obligatorio presentar fotos del atenuador real + factura/remito del proveedor (F.8.8.3)."
+        },
+        {
+            "id": "ENT-PMF",
+            "sigla": "PMF",
+            "nombre": "Project Modifications Form",
+            "regla": "BR.3.1",
+            "formato": ".XLSX",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Tech",
+            "obligatorio": true,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Clasifica el año del vehículo. Para chasis nuevo, incluir fotos del chasis físico real."
+        },
+        {
+            "id": "ENT-RTR",
+            "sigla": "RTR",
+            "nombre": "Ready-To-Run Video",
+            "regla": "BR.3.2",
+            "formato": "YouTube URL Privada",
+            "peso_max_mb": 0,
+            "grupo_penalidad": "Tech",
+            "obligatorio": true,
+            "area": "General",
+            "fecha_limite": null,
+            "notas": "~6 semanas antes. < 1 min (~40 s), continuo sin cortes ni música, audio original. Arrancar, avanzar 20 m, girar en U, volver, frenar y apagar motor con piloto equipado."
+        },
+        {
+            "id": "ENT-PI",
+            "sigla": "PI",
+            "nombre": "Photographic Inspection",
+            "regla": "BR.3.3",
+            "formato": ".ZIP (.JPG)",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Tech",
+            "obligatorio": false,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Obligatorio si NO se entrega Video RTR (grupo Tech). Si hay RTR, es opcional pero da feedback previo y mejora prioridad en inspección."
+        },
+        {
+            "id": "ENT-IC",
+            "sigla": "IC",
+            "nombre": "Inspection Checklist",
+            "regla": "BR.3.4 / BR.5.2.2.1",
+            "formato": ".PDF",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Ninguno",
+            "obligatorio": false,
+            "area": "General",
+            "fecha_limite": null,
+            "notas": "Opcional y sin penalidad, pero entregarlo completo suma prioridad en la fila de Inspección Técnica Mecánica."
+        },
+        {
+            "id": "ENT-CREBOM",
+            "sigla": "CREBOM",
+            "nombre": "Cost Report & eBOM",
+            "regla": "S.3.4 / BR.3.7.3.4",
+            "formato": ".XLSX / .PDF",
+            "peso_max_mb": 200,
+            "grupo_penalidad": "Other",
+            "obligatorio": true,
+            "area": "Industrial",
+            "fecha_limite": null,
+            "notas": "Límite especial de 200 MB. Incluir materiales, procesos, fijaciones y herramental según Cost Tables."
+        },
+        {
+            "id": "ENT-CA",
+            "sigla": "CA",
+            "nombre": "Cost Addendum",
+            "regla": "S.3.7 / BR.3.6",
+            "formato": ".XLSX",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Ninguno",
+            "obligatorio": false,
+            "area": "Industrial",
+            "fecha_limite": null,
+            "notas": "Online hasta 24 h antes del Cost Event. Exige 1 foto única por cada cambio (-10 pts si falta). Altas suman +125%, bajas descuentan -75%."
+        },
+        {
+            "id": "ENT-DB",
+            "sigla": "DB",
+            "nombre": "Design Briefing",
+            "regla": "S.4.3",
+            "formato": ".PDF",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Other",
+            "obligatorio": true,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Usar plantilla oficial sin exceder el máximo de slides ni quitar numeración."
+        },
+        {
+            "id": "ENT-3VD",
+            "sigla": "3VD",
+            "nombre": "Vehicle Drawings (3 Vistas)",
+            "regla": "S.4.4",
+            "formato": ".PDF",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Other",
+            "obligatorio": true,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Tres vistas de líneas (frente, planta y lateral), cada vista en una página separada."
+        },
+        {
+            "id": "ENT-SS",
+            "sigla": "SS",
+            "nombre": "Design Spec Sheet",
+            "regla": "S.4.5 / BR.3.5.2",
+            "formato": ".XLSX",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Other",
+            "obligatorio": true,
+            "area": "Mecanica",
+            "fecha_limite": null,
+            "notas": "Define oficialmente el tipo de combustible (declarar Gasoline / E25). No editar en Google Sheets."
+        },
+        {
+            "id": "ENT-PD",
+            "sigla": "PD",
+            "nombre": "Presentation Document",
+            "regla": "S.2.4",
+            "formato": ".PDF",
+            "peso_max_mb": 25,
+            "grupo_penalidad": "Other",
+            "obligatorio": false,
+            "area": "Industrial",
+            "fecha_limite": null,
+            "notas": "Solo si el Presentation Concept publicado en la web de FSAE Brasil exige entrega previa."
+        }
+    ],
+    "buloneria_critica": {
+        "reglas": "T.8.2–T.8.3 / BR.5.4.7",
+        "grados_validos": [
+            "Métrico Clase 8.8 o superior",
+            "SAE Grado 5 o superior",
+            "AN / MS"
+        ],
+        "cabezas_validas": [
+            "Hexagonal",
+            "Allen (Socket Head Cap)"
+        ],
+        "cabezas_prohibidas": [
+            "Fresada / Avellanada (Countersunk)",
+            "Botón (Button Head)",
+            "Redonda / Panhead / Flat"
+        ],
+        "filetes_minimos": 2,
+        "seguros_validos": [
+            "Tuerca castillo + chaveta (BR.5.4.7.1)",
+            "Arandela estrella (spider washer) + tuerca (BR.5.4.7.1)",
+            "Tuerca autofrenante de nylon (< 80°C)",
+            "Alambre de seguridad (Safety wiring)",
+            "Tuerca de torque prevaleciente (Prevailing torque, presentar repuestos en inspección)"
+        ],
+        "seguros_prohibidos": [
+            "Contratuerca / Jam nut (BR.5.4.7.2)",
+            "Arandela Grower / de presión (Lock washer)",
+            "Loctite / trabarroscas químicos",
+            "Bulones con parche de nylon"
+        ],
+        "zonas_criticas": [
+            "Estructura Primaria",
+            "Sistema de Suspensión",
+            "Sistema de Dirección",
+            "Sistema de Frenos",
+            "Anclajes de Arnés",
+            "Riel de Inyectores (Fuel Rail)",
+            "Cubre cadena / Scatter Shields",
+            "Soportes abulonados de AIP / Atenuador"
+        ]
+    },
+    "secciones": [
+        {
+            "id": "inicial",
+            "nombre": "Inspección Inicial y Equipamiento",
+            "items": [
+                {
+                    "id": "IN-01",
+                    "regla": "VE.3.2 / BR.5.3.1",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Cascos habilitados y sin perforaciones",
+                    "descripcion": "Casco integral cerrado con visor, norma Snell (K2015/2020, M2015/2020/2025, SA2015/2020/2025), SFI 31.1/41.1 o FIA 8859/8860. Prohibido perforar el casco o montar cámaras.",
+                    "valor_objetivo": "NO se acepta INMETRO",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "Cascos con más de 5 años se inspeccionan con rigor extra (BR.5.3.1.2)."
+                },
+                {
+                    "id": "IN-02",
+                    "regla": "VE.3.3.1 / BR.5.3.2",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Buzo antiflama, balaclava, medias, guantes y botas",
+                    "descripcion": "Buzo 1 pieza mín. 2 capas (SFI 3.2A/5 o FIA 8856). Balaclava, medias y guantes antiflama (sin palma solo cuero). Botas SFI 3.3 / FIA 8856. Ropa interior no sintética.",
+                    "valor_objetivo": "100% material antiflama",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "Reparaciones solo con hilo Nomex (llevar carretel a inspección). Botas con agujeros cosidos NO se aceptan (BR.5.3.2.3)."
+                },
+                {
+                    "id": "IN-03",
+                    "regla": "VE.3.3.7",
+                    "fuente": "Rules 2026",
+                    "titulo": "Sujetadores de brazos (Arm Restraints)",
+                    "descripcion": "Fabricados comercialmente (ej. SFI 3.3 con etiqueta), liberables por el piloto sin ayuda en cualquier posición.",
+                    "valor_objetivo": "Comercial / SFI 3.3",
+                    "criticidad": "alta",
+                    "area": "Seguridad",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "IN-04",
+                    "regla": "VE.2.3",
+                    "fuente": "Rules 2026",
+                    "titulo": "Dos matafuegos reglamentarios",
+                    "descripcion": "2 matafuegos de polvo químico seco (AFFF y Halon prohibidos), manómetro de fábrica, 1 en box y 1 acompaña al auto en el Push Bar. Prohibido montarlos en el auto.",
+                    "valor_objetivo": "Mín. 0.9 kg | Rating 10BC / 1A 10BC",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "IN-05",
+                    "regla": "V.4.3.2",
+                    "fuente": "Rules 2026",
+                    "titulo": "Neumáticos de lluvia (Wet Tires)",
+                    "descripcion": "Dibujo moldeado de fábrica (o tallado por fabricante con comprobante). Prohibido tallar a mano.",
+                    "valor_objetivo": "Profundidad mín. 2.4 mm",
+                    "criticidad": "alta",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "IN-06",
+                    "regla": "VE.1 / BR.5.4.2",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Identificación del auto, números y stickers SAE Brasil",
+                    "descripcion": "Número en frente y ambos laterales (alt. >= 150 mm, trazo >= 18 mm, margen 25 mm, alto contraste). Nombre universidad >= 50 mm. Espacio 25x20 cm en trompa para stickers. 4 stickers SAE Brasil/sponsor en trompa.",
+                    "valor_objetivo": "Números 150 mm | Stickers 250x41.7 y 100x100 mm",
+                    "criticidad": "media",
+                    "area": "Industrial",
+                    "alerta_especial": null
+                }
+            ]
+        },
+        {
+            "id": "chasis",
+            "nombre": "Chasis, Estructura Tubular y Atenuador",
+            "items": [
+                {
+                    "id": "CH-01",
+                    "regla": "BR.5.4.6.1 / BR.5.4.6.2",
+                    "fuente": "Addendum FSAEB",
+                    "titulo": "Agujeros de inspección y soldaduras sin amolar",
+                    "descripcion": "Perforar agujero de inspección en Main Hoop y Front Hoop en zona recta, fuera de curvas y preferiblemente ortogonal a la costura. Prohibido amolar soldaduras del chasis.",
+                    "valor_objetivo": "Ø 4.5 mm | 0 soldaduras amoladas",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": "Soldaduras amoladas o de mala calidad serán rechazadas directamente (BR.5.4.6.2)."
+                },
+                {
+                    "id": "CH-02",
+                    "regla": "F.3.2.1 / F.3.4.1 / F.5.8",
+                    "fuente": "Rules 2026",
+                    "titulo": "Main Hoop (Arco Principal)",
+                    "descripcion": "Una sola pieza continua de acero Size A. Inclinación superior < 10° de la vertical. Separación interior inferior >= 380 mm. Extremos abiertos tapados (salvo base de arcos).",
+                    "valor_objetivo": "Acero Size A (mín. Ø 25.0 x 2.0 mm)",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CH-03",
+                    "regla": "F.5.9 / F.6.6",
+                    "fuente": "Rules 2026",
+                    "titulo": "Main Hoop Braces y Soportes",
+                    "descripcion": "Dos tirantes rectos de acero Size B fijados a <= 160 mm del tope del Main Hoop, ángulo >= 30°. Soportes triangulados Size C hacia nodos superior e inferior.",
+                    "valor_objetivo": "<= 160 mm tope | Ángulo >= 30°",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CH-04",
+                    "regla": "F.5.7 / F.6.3",
+                    "fuente": "Rules 2026",
+                    "titulo": "Front Hoop y Front Hoop Bracing",
+                    "descripcion": "Front Hoop acero Size A, tope por encima del volante en cualquier posición, <= 250 mm adelante del volante, inclinación < 20°. Dos tirantes rectos hacia adelante (Size B) a <= 50 mm del tope.",
+                    "valor_objetivo": "Size A | Tirantes <= 50 mm tope",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CH-05",
+                    "regla": "F.6.4",
+                    "fuente": "Rules 2026",
+                    "titulo": "Estructura de Impacto Lateral (Side Impact)",
+                    "descripcion": "Mínimo 3 tubos Size B por lado (superior, inferior y diagonal triangulada). Borde superior del tubo superior entre 290 mm y 345 mm sobre la base del tubo inferior.",
+                    "valor_objetivo": "Zona 290–345 mm | Size B",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CH-06",
+                    "regla": "F.8.2",
+                    "fuente": "Rules 2026",
+                    "titulo": "Placa Anti-Intrusión (AIP)",
+                    "descripcion": "Acero sólido >= 1.5 mm o aluminio sólido >= 4.0 mm entre Front Bulkhead y Atenuador. Si es soldada: cordones >= 25 mm (relación 1:1). Si es abulonada: mín. 8 bulones críticos M8 espaciados >= 50 mm.",
+                    "valor_objetivo": "Acero 1.5 mm / Al 4.0 mm",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CH-07",
+                    "regla": "F.8.4.3.a / F.8.5.6",
+                    "fuente": "Rules 2026",
+                    "titulo": "Atenuador Estándar y refuerzo en Front Bulkhead",
+                    "descripcion": "Centrado lateralmente, borde inferior delantero <= 175 mm sobre la base del Lower SIS. Si se usa Standard Honeycomb IA o FB > 400x350 mm, soldar diagonal o X-brace Size C en el Front Bulkhead.",
+                    "valor_objetivo": "Altura <= 175 mm | X-brace Size C (25x1.2 mm)",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": "Incluir la diagonal/X-brace al soldar el chasis evita tener que realizar ensayos físicos de aplastamiento."
+                },
+                {
+                    "id": "CH-08",
+                    "regla": "F.8.6.3",
+                    "fuente": "Rules 2026",
+                    "titulo": "Despeje de pedalera al Front Bulkhead / AIP",
+                    "descripcion": "En recorrido máximo y ajuste más adelantado, la pedalera debe mantener despeje mínimo respecto a la cara trasera de la AIP, Front Bulkhead y elementos no aplastables.",
+                    "valor_objetivo": "Despeje mín. 25 mm",
+                    "criticidad": "alta",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                }
+            ]
+        },
+        {
+            "id": "cockpit",
+            "nombre": "Cockpit, Arnés y Seguridad del Piloto",
+            "items": [
+                {
+                    "id": "CK-01",
+                    "regla": "T.1.1 / T.1.2 / IN.8",
+                    "fuente": "Rules 2026",
+                    "titulo": "Plantillas de apertura y sección interna del Cockpit",
+                    "descripcion": "La plantilla de apertura debe bajar hasta 25 mm debajo del tope del SIS (o <= 320 mm del piso). La plantilla de sección interna (350x350 mm) debe pasar hasta 100 mm detrás del pedal más retrasado.",
+                    "valor_objetivo": "Paso libre sin interferencias",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CK-02",
+                    "regla": "F.5.6.4–F.5.6.6 / IN.7",
+                    "fuente": "Rules 2026",
+                    "titulo": "Plantilla de piloto (percentil 95) y despeje de casco",
+                    "descripcion": "El casco del percentil 95 y de todos los pilotos debe quedar >= 50 mm debajo de la línea Main Hoop–Front Hoop y >= 50 mm de la línea Main Hoop–base de braces traseros.",
+                    "valor_objetivo": "Despeje mín. 50 mm",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CK-03",
+                    "regla": "T.2.8 / T.2.9",
+                    "fuente": "Rules 2026",
+                    "titulo": "Apoyacabeza (Head Restraint) y Roll Bar Padding",
+                    "descripcion": "Apoyacabeza SFI 45.2 o CONFOR CF45 (esp. >= 38 mm, ancho >= 15 cm, distancia al casco <= 25 mm, agujero inspección ~20 mm). Tubos cerca del casco con padding >= 12 mm (SFI 45.1 / FIA 8857).",
+                    "valor_objetivo": "Esp. 38 mm | Dist. casco <= 25 mm",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "CK-04",
+                    "regla": "T.2.2–T.2.7 / BR.5.4.3–BR.5.4.4",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Arnés 5/6/7 puntos y anclajes",
+                    "descripcion": "SFI 16.1/16.5 o FIA 8853/2016 vigente. Barra de hombros acero Size A. Ángulo hombros +10°/-20°, separación 175–235 mm. Topes axiales en correas envueltas y sobrante > 100 mm enrollado.",
+                    "valor_objetivo": "Vigente 2026 | Espaciado 175–235 mm",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "Prohibido usar dos tuercas o bulones flojos para pivotar; la rosca no debe tocar el soporte del arnés (BR.5.4.3)."
+                },
+                {
+                    "id": "CK-05",
+                    "regla": "T.1.8 / BR.5.4.8",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Firewall rígido, incombustible y sellado",
+                    "descripcion": "Separa cockpit y arnés de combustible, aceite, refrigerante y baterías de litio. Sin línea de visión hasta 100 mm sobre la base del casco. Pasacables con grommets y juntas selladas.",
+                    "valor_objetivo": "Sellado 100% contra fluidos",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "Cinta de aluminio permitida; Silver Tape y mantas asfálticas/bituminosas PROHIBIDAS (BR.5.4.8)."
+                },
+                {
+                    "id": "CK-06",
+                    "regla": "T.1.6 / T.1.7",
+                    "fuente": "Rules 2026",
+                    "titulo": "Cierre de piso (Floor Closeout) y protección térmica",
+                    "descripcion": "Piso sólido no frágil desde pedales hasta Firewall (luces entre paneles <= 3 mm). Aislación térmica (conducción, convección 25 mm y radiación) para que el piloto no toque superficies > 60°C.",
+                    "valor_objetivo": "Luces <= 3 mm | Temp. <= 60°C",
+                    "criticidad": "alta",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                }
+            ]
+        },
+        {
+            "id": "dinamica",
+            "nombre": "Frenos, Suspensión, Dirección y Ruedas",
+            "items": [
+                {
+                    "id": "DN-01",
+                    "regla": "V.1.2 / V.1.3 / V.1.4",
+                    "fuente": "Rules 2026",
+                    "titulo": "Geometría básica y despeje al suelo",
+                    "descripcion": "Distancia entre ejes >= 1525 mm. Trocha menor >= 75% de la mayor. Distancia al suelo bajo Lower SIS <= 90 mm (recomendado <= 75 mm) con acceso para medir sin sacar aero.",
+                    "valor_objetivo": "Wheelbase >= 1525 mm | Altura <= 90 mm",
+                    "criticidad": "alta",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "DN-02",
+                    "regla": "V.3.1",
+                    "fuente": "Rules 2026",
+                    "titulo": "Suspensión operativa y rótulas capturadas",
+                    "descripcion": "Recorrido útil >= 50 mm con piloto sentado. Puntos de anclaje visibles en inspección. Todas las rótulas (rod ends) en doble cizalladura o capturadas con arandela/cabeza mayor al alojamiento.",
+                    "valor_objetivo": "Recorrido >= 50 mm | Doble cizalladura",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "DN-03",
+                    "regla": "V.3.2 / V.3.3 / BR.5.4.5",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Dirección, topes y volante Quick Disconnect",
+                    "descripcion": "Conexión mecánica rígida, juego libre < 7° en volante, topes positivos sin roce. Volante con acople rápido operable con guantes, perímetro continuo (no H ni 8) y material robusto (no acrílico).",
+                    "valor_objetivo": "Juego < 7° | Acople rápido",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "DN-04",
+                    "regla": "T.3.1 / T.3.2",
+                    "fuente": "Rules 2026",
+                    "titulo": "Sistema de frenos de doble circuito",
+                    "descripcion": "Dos circuitos hidráulicos independientes con reservorios separados (o tipo OEM), capaz de bloquear 4 ruedas. Pedal de acero/Al resistente a 2000 N. Prohibidas líneas plásticas sin malla.",
+                    "valor_objetivo": "2 circuitos | Pedal 2000 N",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "DN-05",
+                    "regla": "T.3.4",
+                    "fuente": "Rules 2026",
+                    "titulo": "Luz de freno trasera",
+                    "descripcion": "Roja sobre fondo negro, visible bajo luz solar intensa, área luminosa >= 15 cm², centrada lateralmente entre eje de rueda y hombros del piloto.",
+                    "valor_objetivo": "Área >= 15 cm² | Roja sobre negro",
+                    "criticidad": "alta",
+                    "area": "Electrica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "DN-06",
+                    "regla": "T.5.2.7 / T.5.2.9",
+                    "fuente": "Rules 2026",
+                    "titulo": "Cubre cadena (Chain Scatter Shield) y Finger Guards",
+                    "descripcion": "Protección sólida (no perforada) en acero >= 2.66 mm de espesor y ancho >= 3x el ancho de la cadena, alineada de piñón a corona. Fijada con bulones críticos >= M6. Finger guards en partes giratorias en neutro.",
+                    "valor_objetivo": "Acero >= 2.66 mm | Ancho 3x cadena",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "DN-07",
+                    "regla": "VE.2.1 / VE.2.2",
+                    "fuente": "Rules 2026",
+                    "titulo": "Jacking Point naranja y Push Bar",
+                    "descripcion": "Tubo trasero naranja (Ø 25–30 mm, largo >= 280 mm libre 180° abajo, altura >= 75 mm) visible a 1 m. Push Bar removible para 2 personas de pie que permita empujar, frenar y tirar hacia atrás.",
+                    "valor_objetivo": "Tubo naranja Ø 25–30 mm",
+                    "criticidad": "media",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                }
+            ]
+        },
+        {
+            "id": "motor_combustible",
+            "nombre": "Motor Z400, Admisión, Combustible y Escape",
+            "items": [
+                {
+                    "id": "MC-01",
+                    "regla": "IC.2.4 / BR.5.5.1",
+                    "fuente": "Rules + Addendum",
+                    "titulo": "Brida restrictora de 20.0 mm para Gasolina E25",
+                    "descripcion": "Todo el aire de admisión debe pasar por un único restrictor circular rígido (no móvil). Secuencia obligatoria aspirado: cuerpo de mariposa -> restrictor -> motor. Accesible para medición.",
+                    "valor_objetivo": "Máx. Ø 20.0 mm (E25)",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "MC-02",
+                    "regla": "IC.3.3",
+                    "fuente": "Rules 2026",
+                    "titulo": "Acelerador mecánico por cable y resortes de retorno",
+                    "descripcion": "Accionamiento suave sin trabas, mínimo 2 resortes de retorno en el cuerpo de mariposa (TPS no cuenta). Cable a >= 50 mm del escape y protegido del pie del piloto. Tope positivo en pedal.",
+                    "valor_objetivo": ">= 2 resortes | >= 50 mm escape",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "MC-03",
+                    "regla": "BR.5.5.2 / IC.5.3",
+                    "fuente": "Addendum + Rules",
+                    "titulo": "Tanque vacío en inspección y drenaje manual",
+                    "descripcion": "Presentar el auto en Inspección Técnica con el tanque completamente vacío. Debe tener sistema práctico y manual de drenaje total (válvula/tapón). Tanque dentro de Primary Structure sin cargas estructurales.",
+                    "valor_objetivo": "Tanque vacío | Drenaje 100% manual",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": "Prohibido usar bombas eléctricas (internas o externas) para vaciar el tanque (BR.5.5.2.2)."
+                },
+                {
+                    "id": "MC-04",
+                    "regla": "IC.5.4 / IC.5.6",
+                    "fuente": "Rules 2026",
+                    "titulo": "Cuello de carga, tubo visor de nivel y venteo",
+                    "descripcion": "Cuello >= 35 mm DI, altura >= 125 mm sobre tanque, ángulo <= 30°. Tubo visor transparente (>= 125 mm alto, >= 6 mm DI) con marca permanente a 12–25 mm del tope visible por 2 personas. Venteo con válvula check antivuelco.",
+                    "valor_objetivo": "Cuello >= 35 mm | Visor >= 125 mm",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "MC-05",
+                    "regla": "IC.5.7 / IC.6.1 / BR.5.5.3",
+                    "fuente": "Addendum + Rules",
+                    "titulo": "Líneas de combustible y riel de inyectores",
+                    "descripcion": "Prohibidas líneas plásticas y abrazaderas sinfín (worm gear). Riel de inyectores fijado con soportes y bulones críticos. Mangueras malladas con terminales roscados/prensados de fábrica.",
+                    "valor_objetivo": "Malladas SIN abrazaderas",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": "Mangueras metálicas malladas NO pueden llevar ningún tipo de abrazadera (BR.5.5.3.1)."
+                },
+                {
+                    "id": "MC-06",
+                    "regla": "T.5.4.1 / T.5.5.4 / T.5.6",
+                    "fuente": "Rules 2026",
+                    "titulo": "Refrigerante solo agua, Catch Cans y drenajes de piso",
+                    "descripcion": "Solo agua pura sin aditivos en radiador. Catch cans resistentes a agua hirviendo (>= 0.9 L refrigerante y aceite), detrás del Firewall, sin precintos ni cinta. 2 agujeros de drenaje Ø 25 mm en punto más bajo.",
+                    "valor_objetivo": "Agua pura | Catch cans >= 0.9 L",
+                    "criticidad": "alta",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "MC-07",
+                    "regla": "IC.7.1 / IC.7.2",
+                    "fuente": "Rules 2026",
+                    "titulo": "Salida de escape y prohibición de cinta térmica",
+                    "descripcion": "Salida <= 45 cm detrás del eje trasero y <= 60 cm del suelo. Aislado de elementos inflamables/sensibles. Prohibido envolver el escape con cinta fibrosa/absorbente (header wrap).",
+                    "valor_objetivo": "<= 45 cm eje | <= 60 cm suelo | Sin wrap",
+                    "criticidad": "alta",
+                    "area": "Mecanica",
+                    "alerta_especial": null
+                }
+            ]
+        },
+        {
+            "id": "electrica",
+            "nombre": "Eléctrica de Baja Tensión y Shutdown",
+            "items": [
+                {
+                    "id": "EL-01",
+                    "regla": "T.9.2 / IC.8",
+                    "fuente": "Rules 2026",
+                    "titulo": "Batería LV, fusible principal y arranque a bordo",
+                    "descripcion": "Montada firmemente dentro del chasis debajo de la barra de hombros, borne positivo aislado, protección de sobrecorriente (fusible). Si es litio, carcasa incombustible o reemplazo OEM con datasheet. Arranque 100% a bordo.",
+                    "valor_objetivo": "<= 60 V DC | Fusible + Borne aislado",
+                    "criticidad": "critica",
+                    "area": "Electrica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "EL-02",
+                    "regla": "T.9.3 / IC.9.3 / BR.5.5.4",
+                    "fuente": "Addendum + Rules",
+                    "titulo": "Primary Master Switch FIA 6 polos con resistencia",
+                    "descripcion": "Rotativo mecánico de acción directa (sin relé), lado derecho del piloto junto al Main Hoop a altura del hombro. Posición ON horizontal y marcada; OFF marcada. Corta TODA la corriente (batería, alternador, bomba, encendido).",
+                    "valor_objetivo": "FIA 6 polos + resistencia descarga",
+                    "criticidad": "critica",
+                    "area": "Electrica",
+                    "alerta_especial": "El Addendum recomienda/exige tipo FIA 6 polos con resistencia de descarga para cortar alternador de forma segura (BR.5.5.4)."
+                },
+                {
+                    "id": "EL-03",
+                    "regla": "IC.9.4 / IC.9.1.3",
+                    "fuente": "Rules 2026",
+                    "titulo": "Cockpit Main Switch y simbología eléctrica",
+                    "descripcion": "Botón de emergencia push-pull o push-rotate (presionar = OFF), Ø >= 24 mm, al alcance del piloto atado junto al volante sin obstrucciones. Símbolo eléctrico internacional (rayo rojo en triángulo azul/blanco) junto a ambos switches.",
+                    "valor_objetivo": "Ø >= 24 mm | Triángulo rayo rojo",
+                    "criticidad": "critica",
+                    "area": "Electrica",
+                    "alerta_especial": null
+                },
+                {
+                    "id": "EL-04",
+                    "regla": "T.3.3 / IC.9.1.1",
+                    "fuente": "Rules 2026",
+                    "titulo": "Brake Over Travel Switch (BOTS)",
+                    "descripcion": "Interruptor mecánico SPST (push-pull/rotate o palanca) accionado por recorrido excesivo del pedal de freno. Circuito analógico (sin ECU/FT450), queda enclavado en OFF, abre Shutdown Circuit y NO puede ser reseteado por el piloto.",
+                    "valor_objetivo": "Analógico | No reset por piloto",
+                    "criticidad": "critica",
+                    "area": "Electrica",
+                    "alerta_especial": null
+                }
+            ]
+        },
+        {
+            "id": "prepista",
+            "nombre": "Pruebas Pre-Pista (Egress, Tilt, Noise, Brake)",
+            "items": [
+                {
+                    "id": "PP-01",
+                    "regla": "IN.9.2 / BR.5.7",
+                    "fuente": "Addendum + Rules",
+                    "titulo": "Egress Test (Salida de emergencia)",
+                    "descripcion": "Todos los pilotos con equipo completo, manos en volante conectado. Cronómetro para cuando ambos pies tocan el piso. El juez puede elegir el lado de salida (generalmente el más difícil).",
+                    "valor_objetivo": "<= 5.0 segundos",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "Practicar salida por AMBOS lados (BR.5.7)."
+                },
+                {
+                    "id": "PP-02",
+                    "regla": "IN.11 / BR.5.8",
+                    "fuente": "Addendum + Rules",
+                    "titulo": "Tilt Test (Mesa de inclinación 45° y 60°)",
+                    "descripcion": "Con fluidos al máximo (combustible en marca del visor) y el piloto más alto sentado. A 45°: cero fugas de cualquier fluido. A 60°: sin vuelco (1.7 g) y cero fugas de fluidos inflamables.",
+                    "valor_objetivo": "45° cero fugas | 60° sin vuelco",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "En Brasil, a 60° no se tolera ninguna fuga de fluidos inflamables (aceite, nafta, grasa) en ninguna magnitud (BR.5.8)."
+                },
+                {
+                    "id": "PP-03",
+                    "regla": "IN.12 / BR.5.9",
+                    "fuente": "Addendum + Rules",
+                    "titulo": "Noise & Switch Test (Ruido y cortes de emergencia)",
+                    "descripcion": "Medición a 0.5 m y 45° de la salida del escape en neutro (hasta RPM de velocidad media de pistón 914.4 m/min). Se prueban Primary Master Switch, Cockpit Main Switch y BOTS en marcha.",
+                    "valor_objetivo": "<= 103 dBC ralentí | <= 110 dBC prueba",
+                    "criticidad": "critica",
+                    "area": "Mecanica",
+                    "alerta_especial": "EPP obligatorio para el equipo que acompaña: gafas de seguridad y protectores auditivos propios (BR.5.9)."
+                },
+                {
+                    "id": "PP-04",
+                    "regla": "IN.14.2.2",
+                    "fuente": "Rules 2026",
+                    "titulo": "Brake Test (Prueba dinámica de frenos)",
+                    "descripcion": "Acelerar en línea recta (típicamente 2da marcha) hasta la zona de frenado y bloquear las 4 ruedas simultáneamente sin que se apague el motor.",
+                    "valor_objetivo": "Bloqueo 4 ruedas + motor encendido",
+                    "criticidad": "critica",
+                    "area": "Seguridad",
+                    "alerta_especial": "Recién tras aprobar el Brake Test se habilitan los Dynamic Passes."
+                }
+            ]
+        }
+    ]
+}
